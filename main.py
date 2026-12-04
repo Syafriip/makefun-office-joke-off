@@ -6,7 +6,7 @@ Deterministic: no network, no clock, no randomness.
 """
 import os
 
-LINE = 'My boss loves meetings so much that he scheduled one to talk about why we have so many meetings.'
+LINE = 'Pak Rudi called a meeting to cut down on meetings, ran it forty minutes over, and closed by scheduling a follow-up to discuss why we are always in meetings.'
 LIMIT = 199
 
 
