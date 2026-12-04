@@ -6,6 +6,7 @@ Deterministic: no network, no clock, no randomness.
 """
 import os
 
+# The scored artifact: one sentence, punch word last.
 LINE = 'Pak Rudi called a meeting to cut down on meetings, ran it forty minutes over, and closed by scheduling a follow-up to discuss why we are always in meetings.'
 LIMIT = 199
 
